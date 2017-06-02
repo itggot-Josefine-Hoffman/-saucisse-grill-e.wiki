@@ -21,5 +21,5 @@
 
 2/6 Var in princip klar, ändrade lite på sidan för ipad anpassningen.
 
-
+2/6 Fixade lite varningar jag fick när jag validerade min html och css
 
