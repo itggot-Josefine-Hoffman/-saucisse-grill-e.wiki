@@ -6,7 +6,19 @@
 
 1/5 Photoshopade startsidans bild, meny bild och fler html filer.
 
+8/5 Fixade på min java script
+
 10/5 Lade till fler detaljer. 
+
+16/5 Gjorde en banderoll med rullande text på bokningssidan. 
+
+23/5 Ordnade flex-direction på ett mer passande sätt för de olika sidanpassningarna.
+
+29/5 Skapade sidan "Grillery" för restaurangens bildgalleri.
+
+30/5 Bytte lite bilder
+
+2/6 Var in princip klar, ändrade lite på sidan för ipad anpassningen.
 
 
 
